@@ -1,0 +1,9 @@
+ProjectFile,OriginalFile,CreatedUtc,ModifiedUtc,Content
+LegacySdlWindow/WindowEntry.cpp,sdl/sdl/main.cpp,2015-12-22T20:30:18.1847610Z,2015-12-12T07:58:19.6505126Z,unchanged
+LegacySdlWindow/WindowController.cpp,sdl/sdl/MainGame.cpp,2015-12-22T20:30:18.2316341Z,2015-12-12T04:52:54.7943382Z,unchanged
+LegacySdlWindow/MainGame.h,sdl/sdl/MainGame.h,2015-12-22T20:30:18.3097858Z,2015-12-12T04:24:24.4596224Z,unchanged
+LegacySdlWindow/LegacySdlWindow.vcxproj,sdl/sdl/sdl.vcxproj,2015-12-22T20:30:18.3097858Z,2015-12-12T04:13:54.5955370Z,adapted
+MouseInputDemo/WindowEntry.cpp,sdl/sdl/main.cpp,2015-12-22T20:30:18.1847610Z,2015-12-12T07:58:19.6505126Z,adapted
+MouseInputDemo/WindowController.cpp,sdl/sdl/MainGame.cpp,2015-12-22T20:30:18.2316341Z,2015-12-12T04:52:54.7943382Z,adapted
+MouseInputDemo/MainGame.h,sdl/sdl/MainGame.h,2015-12-22T20:30:18.3097858Z,2015-12-12T04:24:24.4596224Z,adapted
+MouseInputDemo/MouseInputDemo.vcxproj,sdl/sdl/sdl.vcxproj,2015-12-22T20:30:18.3097858Z,2015-12-12T04:13:54.5955370Z,adapted

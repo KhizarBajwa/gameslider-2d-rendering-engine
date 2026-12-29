@@ -1,0 +1,9 @@
+{
+  "solution": {
+    "path": "WindowsFormsApplication14.sln",
+    "projects": [
+      "LegacySdlWindow\\LegacySdlWindow.vcxproj",
+      "MouseInputDemo\\MouseInputDemo.vcxproj"
+    ]
+  }
+}

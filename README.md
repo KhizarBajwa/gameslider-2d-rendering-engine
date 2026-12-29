@@ -47,3 +47,11 @@ dotnet WindowsFormsApplication14\bin\Release\net11.0-windows\CSharp_Game_01.dll 
 
 The [self-test](WindowsFormsApplication14/GameChecks.cs) checks the ground row, both screen edges and reset. It draws two frames in memory to verify that the robot moves and leaves the sky clear behind it.
 
+
+## SDL window exercises
+
+Open WindowsFormsApplication14.sln and select a startup project. LegacySdlWindow preserves the December 2015 SDL2 source. It waits for console input after creating a window. ConsoleStartup.cpp bridges the older SDL entry point to modern MSVC. MouseInputDemo is the SDL3 adaptation with a working event loop and mouse coordinate logging.
+
+Run Build-All.cmd with .NET 11 SDK, Visual Studio MSBuild, the MSVC v142 x86 toolset and a Windows SDK. PracticeProjects.slnf opens only the two C++ projects. Both build for Win32. The required SDL2, SDL3 and GLEW files and license notices are under third_party. The SDL DLLs copy to each output directory during the build.
+
+SourceDates.csv maps the copied files to their original paths and UTC timestamps. The Content column identifies adaptations. Git does not store Windows file dates. Run Restore-SourceDates.ps1 after checkout to apply the recorded dates to the copies.
