@@ -1,9 +1,9 @@
-ï»¿# GameSlider
+# GameSlider
 
-**December 12, 2015 Â· C# Â· Windows Forms Â· System.Drawing**  
+**December 12, 2015 · C# · Windows Forms · System.Drawing**  
 Restored in December 2026 with .NET 11.
 
-I wanted to understand how a game draws a world from a grid. I started with 240 cells, two tile types and a character at a fixed position. Each tile measured 40 pixels, so the entire scene fit in an 800 Ã— 480 drawing area before scaling.
+I wanted to understand how a game draws a world from a grid. I started with 240 cells, two tile types and a character at a fixed position. Each tile measured 40 pixels, so the entire scene fit in an 800 × 480 drawing area before scaling.
 
 ![GameSlider showing a small yellow robot on a single row of ground tiles against a blue sky](docs/screenshots/gameslider.png)
 
@@ -19,7 +19,7 @@ That mismatch is the most interesting part of the restoration. The map already k
 
 | Step | Source | What it does |
 | --- | --- | --- |
-| 1 | [level.cs](WindowsFormsApplication14/level.cs) | Fills a 20 Ã— 12 grid with 220 air cells and 20 ground cells. |
+| 1 | [level.cs](WindowsFormsApplication14/level.cs) | Fills a 20 × 12 grid with 220 air cells and 20 ground cells. |
 | 2 | [Game.cs](WindowsFormsApplication14/Game.cs) | Keeps the player inside the grid and checks the destination tile. |
 | 3 | [GameWin.cs](WindowsFormsApplication14/GameWin.cs) | Handles the arrow keys and asks Windows to repaint after movement. |
 | 4 | [GEngine.cs](WindowsFormsApplication14/GEngine.cs) | Draws the sky, ground tiles and character at the current window scale. |
@@ -55,3 +55,19 @@ Open WindowsFormsApplication14.sln and select a startup project. LegacySdlWindow
 Run Build-All.cmd with .NET 11 SDK, Visual Studio MSBuild, the MSVC v142 x86 toolset and a Windows SDK. PracticeProjects.slnf opens only the two C++ projects. Both build for Win32. The required SDL2, SDL3 and GLEW files and license notices are under third_party. The SDL DLLs copy to each output directory during the build.
 
 SourceDates.csv maps the copied files to their original paths and UTC timestamps. The Content column identifies adaptations. Git does not store Windows file dates. Run Restore-SourceDates.ps1 after checkout to apply the recorded dates to the copies.
+
+## Learning archive
+
+Select the project as the startup project. It targets .NET Framework 4.5 and uses Windows Forms.
+
+### [Keyboard motion](Learning/KeyboardMotion)
+
+Connected the original input and settings classes to the drawing area. Arrow keys move the dot in 16-pixel steps within the panel.
+
+![Starting position](docs/learning/KeyboardMotion0.png)
+
+![Ten steps right](docs/learning/KeyboardMotion1.png)
+
+![Ten steps down](docs/learning/KeyboardMotion2.png)
+
+[Original file dates and adaptation notes](Learning/SourceDates.csv)

@@ -3,7 +3,8 @@
     "path": "WindowsFormsApplication14.sln",
     "projects": [
       "LegacySdlWindow\\LegacySdlWindow.vcxproj",
-      "MouseInputDemo\\MouseInputDemo.vcxproj"
+      "MouseInputDemo\\MouseInputDemo.vcxproj",
+      "Learning\\KeyboardMotion\\KeyboardMotion.csproj"
     ]
   }
 }
