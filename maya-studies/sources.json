@@ -1,0 +1,30 @@
+[
+  {
+    "folder": "cart",
+    "source_file": "01_10.ma",
+    "sha256": "157cad7eaf590cc24cb086d2a4d01fc85341fcb0cc41a940aa9ecd8e513a06fe",
+    "modified_ns": 1403763072000000000,
+    "description": "Detailed four-wheel cart model."
+  },
+  {
+    "folder": "animation-study",
+    "source_file": "bajwa.mb",
+    "sha256": "cd86d8fe28f52000631bf44083654e96e295b1a8fc81051115b7648c5bde4c54",
+    "modified_ns": 1439359921470284900,
+    "description": "177 meshes and 1,649 animation curves. Playback remains unverified."
+  },
+  {
+    "folder": "car-body",
+    "source_file": "Car_Half.mb",
+    "sha256": "078399a4a0ddbaef40cec5ea0bde751f2cb23a855013e5979f705139c8653ed9",
+    "modified_ns": 1439541688451171200,
+    "description": "Recognizable partial car body."
+  },
+  {
+    "folder": "animated-flag",
+    "source_file": "Flag.mb",
+    "sha256": "81db47f299605c94b5946bc53d88cbade613e9ecdb201c2b35cf40486dbcb09f",
+    "modified_ns": 1439532702765219400,
+    "description": "Flag scene with 86 animation curves."
+  }
+]
